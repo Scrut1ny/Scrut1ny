@@ -1,16 +1,26 @@
-## Hi there 👋
+<h1 align="center">Hello, friend.</h1>
 
-<!--
-**Scrut1ny/Scrut1ny** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  I enjoy making unique programs and guides. Hope you find something interesting or useful.
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contact Me
+
+  - <img src="https://external-content.duckduckgo.com/ip3/discord.com.ico" width="16" height="16">  Discord
+    ```
+    xcvq_.
+    ```
+
+## Support Me
+
+  - <img src="https://external-content.duckduckgo.com/ip3/www.getmonero.org.ico" width="16" height="16">onero (XMR)
+    ```
+    8C86X64ZWqmPEx72hNyBm8Ls6VL5j2nUH1G7pU9p7MAF9gWP4Nj7bbm5zz8SHngC4CHArmKY4BdVnKcoDH6dT8mw7kL2u9S
+    ```
+  - <img src="https://external-content.duckduckgo.com/ip3/z.cash.ico" width="16" height="16">cash (ZEC)
+    - Shielded: Unified Address (Orchard + Z-Sapling)
+    ```
+    u142lxl4z0q3tjv470zjcxtkc4qr8a62m083n4px70x7uccxgs56z5k60c4qf3lf0hxm67e0emyqzaafcnqv8afyjr2jj2vppl8qtf4f8wljxqwumn3eswcxc99e8mzsfclh4a76wtwylvhys2sqqqjaq37puj64zkp5l2zhhytnrn98v3wjdkegjwzd697s8vtxw5se20x3rzux9tev3
+    ```
